@@ -18,7 +18,7 @@ public class SortedListGenerator {
 	}
 	
 	public static void main(String[] args){
-		final int ANZAHL = 20000000; //20.000.000
+		final int ANZAHL = 18000000; //20.000.000
 		
 		long[] a = getSortedList(ANZAHL);
 		long gesuchteZahl = a[ANZAHL-1];
